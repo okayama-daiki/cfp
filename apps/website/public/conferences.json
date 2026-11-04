@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-25T23:17:14Z",
+  "generated_at": "2026-11-04T09:03:39Z",
   "conference_series": [
     {
       "id": "PODC",
@@ -110,9 +110,15 @@
           "end_at_utc": "2027-06-04T23:59:59Z",
           "milestones": [
             {
-              "type": "full_paper_submission_deadline",
+              "type": "abstract_submission_deadline",
               "at_utc": "2026-11-01T11:59:59Z",
-              "source_url": "https://cyprusconferences.org/sirocco2027/",
+              "source_url": "https://cyprusconferences.org/sirocco2027/submissions-deadline-extended/",
+              "is_estimated": false
+            },
+            {
+              "type": "full_paper_submission_deadline",
+              "at_utc": "2026-11-08T11:59:59Z",
+              "source_url": "https://cyprusconferences.org/sirocco2027/submissions-deadline-extended/",
               "is_estimated": false
             },
             {
@@ -487,10 +493,45 @@
               "at_utc": "2026-09-30T14:59:00Z",
               "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al210.html",
               "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2026-11-13T14:59:59Z",
+              "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al210.html",
+              "is_estimated": false
             }
           ],
           "call_for_paper": {
             "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al210.html",
+            "page_count": 8
+          }
+        },
+        {
+          "id": "SIGAL-211",
+          "series_id": "SIGAL",
+          "name": "第211回アルゴリズム研究発表会",
+          "year": 2027,
+          "ordinal_no": 211,
+          "url": "https://www.ipsj.or.jp/kenkyukai/event/al211.html",
+          "venue": "宮崎県婦人会館 大会議室（さくら）（宮崎県宮崎市、対面開催）",
+          "start_at_utc": "2027-01-26T00:00:00Z",
+          "end_at_utc": "2027-01-27T23:59:59Z",
+          "milestones": [
+            {
+              "type": "submission_deadline",
+              "at_utc": "2026-11-16T14:59:00Z",
+              "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al211.html",
+              "is_estimated": false
+            },
+            {
+              "type": "camera_ready",
+              "at_utc": "2026-12-23T14:59:00Z",
+              "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al211.html",
+              "is_estimated": false
+            }
+          ],
+          "call_for_paper": {
+            "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al211.html",
             "page_count": 8
           }
         }
@@ -923,6 +964,12 @@
             {
               "type": "registration_deadline",
               "at_utc": "2026-10-31T14:59:59Z",
+              "source_url": "https://orsj.org/ramp/ramp2026/",
+              "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2026-11-20T14:59:59Z",
               "source_url": "https://orsj.org/ramp/ramp2026/",
               "is_estimated": false
             }
@@ -1498,8 +1545,8 @@
           "ordinal_no": 52,
           "url": "https://www.issac-conference.org",
           "venue": "Tsukuba, Japan",
-          "start_at_utc": null,
-          "end_at_utc": null,
+          "start_at_utc": "2027-07-12T00:00:00Z",
+          "end_at_utc": "2027-07-15T23:59:59Z",
           "milestones": [
             {
               "type": "abstract_submission_deadline",
@@ -2420,8 +2467,36 @@
           "venue": "Indian Institute of Science, Bengaluru, India",
           "start_at_utc": "2027-06-21T00:00:00Z",
           "end_at_utc": "2027-06-25T23:59:59Z",
-          "milestones": [],
-          "call_for_paper": null
+          "milestones": [
+            {
+              "type": "abstract_submission_deadline",
+              "at_utc": "2026-11-26T11:59:59Z",
+              "source_url": "https://cgweek27.computational-geometry.org/contribute/",
+              "is_estimated": false
+            },
+            {
+              "type": "full_paper_submission_deadline",
+              "at_utc": "2026-12-03T11:59:59Z",
+              "source_url": "https://cgweek27.computational-geometry.org/contribute/",
+              "is_estimated": false
+            },
+            {
+              "type": "notification",
+              "at_utc": "2027-02-05T00:00:00Z",
+              "source_url": "https://cgweek27.computational-geometry.org/contribute/",
+              "is_estimated": false
+            },
+            {
+              "type": "camera_ready",
+              "at_utc": "2027-03-29T00:00:00Z",
+              "source_url": "https://cgweek27.computational-geometry.org/contribute/",
+              "is_estimated": false
+            }
+          ],
+          "call_for_paper": {
+            "source_url": "https://cgweek27.computational-geometry.org/contribute/",
+            "page_count": null
+          }
         },
         {
           "id": "SoCG-2025",
@@ -2994,6 +3069,24 @@
               "at_utc": "2026-10-29T11:59:59Z",
               "source_url": "https://opodis26.software.imdea.org/cfp.html",
               "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2026-11-22T00:00:00Z",
+              "source_url": "https://opodis26.software.imdea.org/#registration",
+              "is_estimated": false
+            },
+            {
+              "type": "camera_ready",
+              "at_utc": "2026-11-26T11:59:59Z",
+              "source_url": "https://opodis26.software.imdea.org/cfp.html",
+              "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2026-12-04T00:00:00Z",
+              "source_url": "https://opodis26.software.imdea.org/#registration",
+              "is_estimated": false
             }
           ],
           "call_for_paper": {
@@ -3043,8 +3136,20 @@
               "is_estimated": false
             },
             {
+              "type": "notification",
+              "at_utc": "2027-03-01T00:00:00Z",
+              "source_url": "https://ismp2027.mathopt.nl/",
+              "is_estimated": false
+            },
+            {
               "type": "registration_deadline",
               "at_utc": "2027-03-15T00:00:00Z",
+              "source_url": "https://ismp2027.mathopt.nl/",
+              "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2027-07-01T00:00:00Z",
               "source_url": "https://ismp2027.mathopt.nl/",
               "is_estimated": false
             }
@@ -3094,13 +3199,25 @@
             },
             {
               "type": "notification",
-              "at_utc": "2027-03-07T00:00:00Z",
+              "at_utc": "2027-03-16T00:00:00Z",
               "source_url": "https://euro2027athens.com/important-days/",
               "is_estimated": false
             },
             {
               "type": "registration_deadline",
-              "at_utc": "2027-03-28T23:59:59Z",
+              "at_utc": "2027-04-01T23:59:59Z",
+              "source_url": "https://euro2027athens.com/important-days/",
+              "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2027-04-22T23:59:59Z",
+              "source_url": "https://euro2027athens.com/important-days/",
+              "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2027-05-30T23:59:59Z",
               "source_url": "https://euro2027athens.com/important-days/",
               "is_estimated": false
             }
@@ -3482,23 +3599,38 @@
             {
               "type": "abstract_submission_deadline",
               "at_utc": "2027-01-05T11:59:59Z",
-              "source_url": "https://2027.ijcai.org/",
+              "source_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
               "is_estimated": false
             },
             {
               "type": "full_paper_submission_deadline",
               "at_utc": "2027-01-12T11:59:59Z",
-              "source_url": "https://2027.ijcai.org/",
+              "source_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+              "is_estimated": false
+            },
+            {
+              "type": "phase1_notification",
+              "at_utc": "2027-02-26T11:59:59Z",
+              "source_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
               "is_estimated": false
             },
             {
               "type": "notification",
-              "at_utc": "2027-04-21T00:00:00Z",
-              "source_url": "https://2027.ijcai.org/",
+              "at_utc": "2027-04-22T11:59:59Z",
+              "source_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+              "is_estimated": false
+            },
+            {
+              "type": "camera_ready",
+              "at_utc": "2027-05-08T11:59:59Z",
+              "source_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
               "is_estimated": false
             }
           ],
-          "call_for_paper": null
+          "call_for_paper": {
+            "source_url": "https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/",
+            "page_count": 9
+          }
         }
       ]
     },
@@ -3999,7 +4131,7 @@
           "year": 2026,
           "ordinal_no": 40,
           "url": "https://neurips.cc/Conferences/2026",
-          "venue": "Sydney, Australia",
+          "venue": "ICC Sydney, Sydney, Australia",
           "start_at_utc": "2026-12-06T00:00:00Z",
           "end_at_utc": "2026-12-12T23:59:59Z",
           "milestones": [
@@ -4026,6 +4158,12 @@
               "at_utc": "2026-10-31T11:59:59Z",
               "source_url": "https://neurips.cc/Conferences/2026/Dates",
               "is_estimated": false
+            },
+            {
+              "type": "camera_ready",
+              "at_utc": "2026-11-07T11:59:59Z",
+              "source_url": "https://neurips.cc/Conferences/2026/Dates",
+              "is_estimated": false
             }
           ],
           "call_for_paper": {
@@ -4048,7 +4186,7 @@
           "year": 2027,
           "ordinal_no": 52,
           "url": "https://sofsem2027.conf.uoi.gr/",
-          "venue": "Ioannina, Greece",
+          "venue": "Karolos Papoulias Conference Center, University of Ioannina, Ioannina, Greece",
           "start_at_utc": "2027-02-02T00:00:00Z",
           "end_at_utc": "2027-02-05T23:59:59Z",
           "milestones": [
