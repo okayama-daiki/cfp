@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-04T09:03:39Z",
+  "generated_at": "2026-11-09T00:55:30Z",
   "conference_series": [
     {
       "id": "PODC",
@@ -112,13 +112,13 @@
             {
               "type": "abstract_submission_deadline",
               "at_utc": "2026-11-01T11:59:59Z",
-              "source_url": "https://cyprusconferences.org/sirocco2027/submissions-deadline-extended/",
+              "source_url": "https://cyprusconferences.org/sirocco2027/",
               "is_estimated": false
             },
             {
               "type": "full_paper_submission_deadline",
               "at_utc": "2026-11-08T11:59:59Z",
-              "source_url": "https://cyprusconferences.org/sirocco2027/submissions-deadline-extended/",
+              "source_url": "https://cyprusconferences.org/sirocco2027/",
               "is_estimated": false
             },
             {
