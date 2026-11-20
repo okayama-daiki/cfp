@@ -17,6 +17,7 @@ export const SERIES_GENRES: Readonly<Record<string, readonly GenreId[]>> = {
   ESA: ["algorithms"],
   ISAAC: ["algorithms"],
   SoCG: ["algorithms", "geometry"],
+  EuroCG: ["algorithms", "geometry"],
   CCCG: ["algorithms", "geometry"],
   ITCS: ["algorithms"],
   SWAT: ["algorithms"],

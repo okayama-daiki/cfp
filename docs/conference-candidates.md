@@ -1,11 +1,12 @@
 # 学会の追加候補
 
-更新日：2026-10-19。公式サイトの対象分野を参考に、研究室の4分類から追加候補を整理した。WADS・COCOON・STACS・MFCS・FSTTCS・SOSA・NeurIPS・SOFSEM を追加し、全59シリーズとなった。登録日程と推定の根拠は[2026-10-19の追加記録](data/2026-10-19-added-conferences.md)を参照。IWOCA・LATIN・IJCAI・ICAPS・CP の登録根拠は[2026-10-06の追加記録](data/2026-10-06-added-conferences.md)に残している。
+更新日：2026-11-20。公式サイトの対象分野を参考に、研究室の4分類から追加候補を整理した。EuroCG の追加で全60シリーズとなった。WADS・COCOON・STACS・MFCS・FSTTCS・SOSA・NeurIPS・SOFSEM の登録日程と推定の根拠は[2026-10-19の追加記録](data/2026-10-19-added-conferences.md)を参照。IWOCA・LATIN・IJCAI・ICAPS・CP の登録根拠は[2026-10-06の追加記録](data/2026-10-06-added-conferences.md)に残している。
 
 ## 今回登録したシリーズ
 
 | シリーズ | ジャンル                                     | 登録内容                                                   |
 | -------- | -------------------------------------------- | ---------------------------------------------------------- |
+| EuroCG   | Algorithms & Theory / Computational Geometry | 2026・2027年の開催日と投稿締切、2028年の開催日             |
 | WADS     | Algorithms & Theory / Computational Geometry | 2025年の公式日程・締切、隔年開催に合わせた2027年の推定締切 |
 | COCOON   | Algorithms & Theory                          | 2026年の公式日程・締切、2027年の推定締切                   |
 | STACS    | Algorithms & Theory                          | 2027年の公式日程・公開締切                                 |
@@ -36,12 +37,11 @@
 
 ## 対象範囲に応じて追加する候補
 
-| 会議                                  | 分類案                                       | 位置づけ・公式情報                                                                                                                                                                                                                                                              |
-| ------------------------------------- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| EuroCG                                | Computational Geometry / Algorithms & Theory | 計算幾何の年次ワークショップ。ワークショップも追跡対象に含める場合の有力候補。[EuroCG 公式](https://www.eurocg.org/)                                                                                                                                                            |
-| IPDPS                                 | Distributed Computing / Algorithms & Theory  | 並列・分散処理のアルゴリズムに加えて、HPC のシステムや実装も扱う。[IPDPS 2027 CFP](https://www.ipdps.org/ipdps2027/2027-call-for-papers.html)                                                                                                                                   |
-| ICDCS                                 | Distributed Computing                        | 分散コンピューティングシステムまで範囲を広げる場合の候補。[ICDCS 2027](https://icdcs2027.icdcs.org/)                                                                                                                                                                            |
-| SIAM Conference on Optimization（OP） | OR / AI                                      | 連続最適化などを含めた最適化全般を補う。SIOPT は雑誌名なので、会議の識別には OP を使う。[OP26](https://www.siam.org/conferences-events/past-event-archive/op26/)・[SIAM Optimization](https://www.siam.org/get-involved/connect-with-a-community/activity-groups/optimization/) |
+| 会議                                  | 分類案                                      | 位置づけ・公式情報                                                                                                                                                                                                                                                              |
+| ------------------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| IPDPS                                 | Distributed Computing / Algorithms & Theory | 並列・分散処理のアルゴリズムに加えて、HPC のシステムや実装も扱う。[IPDPS 2027 CFP](https://www.ipdps.org/ipdps2027/2027-call-for-papers.html)                                                                                                                                   |
+| ICDCS                                 | Distributed Computing                       | 分散コンピューティングシステムまで範囲を広げる場合の候補。[ICDCS 2027](https://icdcs2027.icdcs.org/)                                                                                                                                                                            |
+| SIAM Conference on Optimization（OP） | OR / AI                                     | 連続最適化などを含めた最適化全般を補う。SIOPT は雑誌名なので、会議の識別には OP を使う。[OP26](https://www.siam.org/conferences-events/past-event-archive/op26/)・[SIAM Optimization](https://www.siam.org/get-involved/connect-with-a-community/activity-groups/optimization/) |
 
 ## データ登録時に確認すること
 
