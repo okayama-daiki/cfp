@@ -123,9 +123,10 @@
     {
       "id": "orsj-autumn",
       "kind": "static_html",
-      "role": "official",
+      "role": "discovery",
       "url_template": "https://orsj.org/${year}f/conference/",
-      "series_ids": ["ORSJ-autumn"]
+      "series_ids": ["ORSJ-autumn"],
+      "aliases": ["${year}年秋季大会", "${year}年秋季研究発表会"]
     },
     {
       "id": "orsj-rss",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:31:04Z",
+  "generated_at": "2026-12-19T14:34:52Z",
   "conference_series": [
     {
       "id": "PODC",
@@ -556,6 +556,35 @@
             "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al211.html",
             "page_count": 8
           }
+        },
+        {
+          "id": "SIGAL-212",
+          "series_id": "SIGAL",
+          "name": "第212回アルゴリズム研究発表会",
+          "year": 2027,
+          "ordinal_no": 212,
+          "url": "https://www.ipsj.or.jp/kenkyukai/event/al212.html",
+          "venue": "名古屋大学 東山キャンパス 情報学研究科棟1階第一講義室（対面開催）",
+          "start_at_utc": "2027-03-03T00:00:00Z",
+          "end_at_utc": "2027-03-03T23:59:59Z",
+          "milestones": [
+            {
+              "type": "submission_deadline",
+              "at_utc": "2027-01-04T14:59:00Z",
+              "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al212.html",
+              "is_estimated": false
+            },
+            {
+              "type": "camera_ready",
+              "at_utc": "2027-02-01T14:59:00Z",
+              "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al212.html",
+              "is_estimated": false
+            }
+          ],
+          "call_for_paper": {
+            "source_url": "https://www.ipsj.or.jp/kenkyukai/event/al212.html",
+            "page_count": 8
+          }
         }
       ]
     },
@@ -803,6 +832,12 @@
               "is_estimated": false
             },
             {
+              "type": "abstract_submission_deadline",
+              "at_utc": "2027-01-12T14:59:59Z",
+              "source_url": "https://orsj.org/2027s/presentationapplication",
+              "is_estimated": false
+            },
+            {
               "type": "registration_deadline",
               "at_utc": "2027-02-08T14:59:59Z",
               "source_url": "https://orsj.org/2027s/%E5%8F%82%E5%8A%A0%E7%94%B3%E8%BE%BC/",
@@ -816,8 +851,8 @@
             }
           ],
           "call_for_paper": {
-            "source_url": "https://orsj.org/2027s/%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A/",
-            "page_count": null
+            "source_url": "https://orsj.org/2027s/presentationapplication",
+            "page_count": 2
           }
         }
       ]
@@ -904,7 +939,7 @@
           "name": "日本オペレーションズ・リサーチ学会2027年秋季研究発表会",
           "year": 2027,
           "ordinal_no": null,
-          "url": "https://orsj.org/2027f/conference/",
+          "url": "https://orsj.org/conference",
           "venue": "札幌市近郊（会場未定）",
           "start_at_utc": null,
           "end_at_utc": null,
@@ -1228,8 +1263,24 @@
           "venue": "University of Iowa, Iowa City, Iowa, USA",
           "start_at_utc": "2027-05-25T00:00:00Z",
           "end_at_utc": "2027-05-28T23:59:59Z",
-          "milestones": [],
-          "call_for_paper": null
+          "milestones": [
+            {
+              "type": "abstract_submission_deadline",
+              "at_utc": "2027-02-21T11:59:59Z",
+              "source_url": "https://www.mixedinteger.org/2027/posters.html",
+              "is_estimated": false
+            },
+            {
+              "type": "notification",
+              "at_utc": "2027-03-10T00:00:00Z",
+              "source_url": "https://www.mixedinteger.org/2027/posters.html",
+              "is_estimated": false
+            }
+          ],
+          "call_for_paper": {
+            "source_url": "https://www.mixedinteger.org/2027/posters.html",
+            "page_count": 2
+          }
         }
       ]
     },
@@ -2306,7 +2357,7 @@
           "year": 2027,
           "ordinal_no": 21,
           "url": "https://sites.google.com/gapps.ntnu.edu.tw/walcom2027/",
-          "venue": "Taipei, Taiwan",
+          "venue": "Chang Yung-Fa Foundation International Convention Center, Taipei, Taiwan",
           "start_at_utc": "2027-03-24T00:00:00Z",
           "end_at_utc": "2027-03-26T23:59:59Z",
           "milestones": [
@@ -2327,10 +2378,22 @@
               "at_utc": "2026-11-29T11:59:59Z",
               "source_url": "https://sites.google.com/gapps.ntnu.edu.tw/walcom2027/call-for-papers",
               "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2027-01-13T11:59:59Z",
+              "source_url": "https://sites.google.com/gapps.ntnu.edu.tw/walcom2027/registration",
+              "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2027-03-01T11:59:59Z",
+              "source_url": "https://sites.google.com/gapps.ntnu.edu.tw/walcom2027/registration",
+              "is_estimated": false
             }
           ],
           "call_for_paper": {
-            "source_url": "https://sites.google.com/gapps.ntnu.edu.tw/walcom2027/submission",
+            "source_url": "https://sites.google.com/gapps.ntnu.edu.tw/walcom2027/accepted-papers/submission",
             "page_count": 14
           }
         }
@@ -2397,18 +2460,30 @@
             {
               "type": "full_paper_submission_deadline",
               "at_utc": "2026-09-16T11:59:59Z",
-              "source_url": "https://icalp.uj.edu.pl/track-b/",
+              "source_url": "https://2027.icalp.org/track-b/",
               "is_estimated": false
             },
             {
               "type": "notification",
               "at_utc": "2026-12-08T00:00:00Z",
-              "source_url": "https://icalp.uj.edu.pl/track-b/",
+              "source_url": "https://2027.icalp.org/track-b/",
+              "is_estimated": false
+            },
+            {
+              "type": "full_paper_submission_deadline",
+              "at_utc": "2027-02-11T11:59:59Z",
+              "source_url": "https://2027.icalp.org/track-a/",
+              "is_estimated": false
+            },
+            {
+              "type": "notification",
+              "at_utc": "2027-04-20T00:00:00Z",
+              "source_url": "https://2027.icalp.org/track-a/",
               "is_estimated": false
             }
           ],
           "call_for_paper": {
-            "source_url": "https://icalp.uj.edu.pl/track-b/",
+            "source_url": "https://2027.icalp.org/track-a/",
             "page_count": null
           }
         }
@@ -3796,14 +3871,14 @@
             },
             {
               "type": "registration_deadline",
-              "at_utc": "2027-05-06T11:59:59Z",
-              "source_url": "https://kam.mff.cuni.cz/conferences/iwoca27/",
+              "at_utc": "2027-04-26T00:00:00Z",
+              "source_url": "https://kam.mff.cuni.cz/conferences/iwoca27/registration.html",
               "is_estimated": false
             },
             {
               "type": "registration_deadline",
-              "at_utc": "2027-06-16T11:59:59Z",
-              "source_url": "https://kam.mff.cuni.cz/conferences/iwoca27/",
+              "at_utc": "2027-06-16T00:00:00Z",
+              "source_url": "https://kam.mff.cuni.cz/conferences/iwoca27/registration.html",
               "is_estimated": false
             }
           ],
@@ -3962,7 +4037,7 @@
             },
             {
               "type": "notification",
-              "at_utc": "2027-02-26T00:00:00Z",
+              "at_utc": "2027-03-19T00:00:00Z",
               "source_url": "https://icaps27.icaps-conference.org/calls/cfp/",
               "is_estimated": false
             }
@@ -4520,7 +4595,13 @@
             {
               "type": "registration_deadline",
               "at_utc": "2027-01-12T11:59:59Z",
-              "source_url": "https://sofsem2027.conf.uoi.gr/index.php?id=call-for-papers",
+              "source_url": "https://sofsem2027.conf.uoi.gr/index.php?id=registration",
+              "is_estimated": false
+            },
+            {
+              "type": "registration_deadline",
+              "at_utc": "2027-01-28T11:59:59Z",
+              "source_url": "https://sofsem2027.conf.uoi.gr/index.php?id=registration",
               "is_estimated": false
             }
           ],
