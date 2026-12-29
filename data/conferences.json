@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:05:42Z",
+  "generated_at": "2026-12-29T00:22:02Z",
   "conference_series": [
     {
       "id": "PODC",
@@ -3224,6 +3224,19 @@
             "source_url": "https://algo-conference.org/2026/ipec/",
             "page_count": 1
           }
+        },
+        {
+          "id": "IPEC-2027",
+          "series_id": "IPEC",
+          "name": "International Symposium on Parameterized and Exact Computation 2027",
+          "year": 2027,
+          "ordinal_no": null,
+          "url": "https://fpt.wikidot.com/ipec",
+          "venue": "Paris, France",
+          "start_at_utc": null,
+          "end_at_utc": null,
+          "milestones": [],
+          "call_for_paper": null
         }
       ]
     },
@@ -3279,6 +3292,19 @@
             "source_url": "https://www.disc-conference.org/wp/disc2026/call-for-papers/",
             "page_count": null
           }
+        },
+        {
+          "id": "DISC-2027",
+          "series_id": "DISC",
+          "name": "International Symposium on Distributed Computing 2027",
+          "year": 2027,
+          "ordinal_no": null,
+          "url": "https://www.disc-conference.org/wp/",
+          "venue": "Lisbon, Portugal",
+          "start_at_utc": null,
+          "end_at_utc": null,
+          "milestones": [],
+          "call_for_paper": null
         }
       ]
     },
@@ -4548,6 +4574,19 @@
             "source_url": "https://neurips.cc/Conferences/2026/CallForPapers",
             "page_count": 9
           }
+        },
+        {
+          "id": "NeurIPS-2027",
+          "series_id": "NeurIPS",
+          "name": "Annual Conference on Neural Information Processing Systems 2027",
+          "year": 2027,
+          "ordinal_no": null,
+          "url": "https://neurips.cc/Conferences/FutureMeetings",
+          "venue": "Europe",
+          "start_at_utc": null,
+          "end_at_utc": null,
+          "milestones": [],
+          "call_for_paper": null
         }
       ]
     },
