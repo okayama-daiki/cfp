@@ -23,12 +23,12 @@ jobs:
 
     steps:
       - name: Checkout main
-        uses: actions/checkout@v6.0.2
+        uses: actions/checkout@v7.0.1
         with:
           ref: main
 
       - name: Setup vp
-        uses: voidzero-dev/setup-vp@v1.21.2
+        uses: voidzero-dev/setup-vp@v1.23.3
         with:
           node-version: "22"
           cache: true
@@ -56,13 +56,13 @@ jobs:
         run: vp test
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5.0.0
+        uses: actions/configure-pages@v6.0.0
 
       - name: Build website
         run: vp run website#build
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v4.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: apps/website/dist
 
@@ -78,7 +78,7 @@ jobs:
 
       - name: Upload update report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: deterministic-conference-update-report
           path: deterministic-update-report.json
@@ -101,4 +101,4 @@ jobs:
     steps:
       - name: Deploy
         id: deployment
-        uses: actions/deploy-pages@v4.0.5
+        uses: actions/deploy-pages@v5.0.1
